@@ -59,3 +59,8 @@ src/data/bilibili-data.json
 *.psd~
 *.cmo3
 *.vtube.json
+
+# 误提交的凭据文件（防再次出现）
+UsersTqZzMiao*
+*.secrets*
+
