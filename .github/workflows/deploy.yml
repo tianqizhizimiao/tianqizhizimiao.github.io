@@ -36,12 +36,11 @@ jobs:
         run: pnpm install --no-frozen-lockfile
       
       - name: Build site
+        # 如果需要启用内容分离,取消以下注释并在本步骤下加 env 配置
+        # ENABLE_CONTENT_SYNC: true
+        # CONTENT_REPO_URL: ${{ secrets.CONTENT_REPO_URL }}
+        # USE_SUBMODULE: true
         run: pnpm run build
-        env:
-          # 如果需要启用内容分离,取消以下注释并配置
-          # ENABLE_CONTENT_SYNC: true
-          # CONTENT_REPO_URL: ${{ secrets.CONTENT_REPO_URL }}
-          # USE_SUBMODULE: true
 
       - name: Disable Jekyll
         run: touch dist/.nojekyll
